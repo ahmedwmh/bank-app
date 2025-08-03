@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Modern Bank App</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+
+       
+    </head>
+
+    <body  >
+
+
+        <section class="container">
+            <nav>
+                <div class="user">
+                    <img class="logo" src="assets/images/ahmeda.png" alt="">
+                    <p class="hidden">
+                        Welcome Back , <span class="welcome_user">UserName</span>
+                    </p>
+                </div>    
+                </div>
+                <form  class="login">
+                    <input class="auth_username" type="text" placeholder="userName">
+                    <input class="auth_pin" type="text" placeholder="Pin">
+                    <button type="submit" class="auth_login_btn">Login</button>
+                </form>
+            </nav>
+        </section>
+
+    
+       
+
+
+    <div class="balance container ">
+        <h2>Account Balance : $<span class="balance_label">3000</span></h2>
+    </div>    
+    <main class="container">
+       
+        <div class="movements">
+           
+            <!-- <div class="box">
+
+                <div class="pos-label">
+                    Deposit
+                </div>
+                <p class="mov">$1000</p>
+            </div>
+            
+            
+            <div class="box">
+                <div class="neg-label">
+                    Withdraw
+                </div>
+                <p class="mov">- $1000</p>
+            </div> -->
+
+            
+        </div>
+        <div class="actions">
+            <div class="loans-container">
+                <h3>Loans</h3>
+                <form  class="loans-form">
+                    <input type="text" class="loans_user_name" placeholder="userName">
+                    <input type="text" class="loans_amount" placeholder="Amount">
+                    <button type="submit" class="loans_btn">
+                        transfare
+                    </button>
+                </form>
+            </div>
+            <div class="delete-account-container">
+               <h3>Delete Account</h3>
+               <form class="delete-account-form">
+                    <input type="text" class="delete_user_name" placeholder="userName">
+                    <button type="submit" class="delete_account_btn delete-account_btn">
+                        Delete
+                    </button>
+               </form>
+            </div>
+        </div>
+    </main>
+    <div class="movements-info container">
+       <div class="info">
+            <div class="total-deposit">
+                <h4>Total Deposit $ <span class="total_deposit_label">12000</span></h3>
+            </div>
+            <div class="total-withdraw">
+                <h4>Total Withdraw $ <span class="total_withdraw_label">4000</span></h3>
+            </div>
+       </div>
+       <div class="logout">
+        <h4 class="logout_label">00:05:00</h4>
+       </div>
+    </div> 
+       
+
+
+        
+
+
+       <script src="javascript/app.js" type="module" defer> </script> 
+    </body>
+</html>

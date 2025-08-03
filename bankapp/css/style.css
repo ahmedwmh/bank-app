@@ -1,0 +1,353 @@
+:root {
+    --bg-color: #181A20;
+    --bg-gradient: linear-gradient(135deg, #232526 0%, #414345 100%);
+    --text-color: #E0E0E0;
+    --green-color: #22D184;
+    --red-color: #FF4C60;
+    --accent-color: #2D2F36;
+    --secondary-bg: #23262F;
+    --box-bg: #23262F;
+    --card-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    --border-radius: 18px;
+    --input-bg: #23262F;
+    --input-border: #353945;
+    --focus-outline: 2px solid #22D184;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg-gradient);
+    color: var(--text-color);
+    font-family: 'Inter', 'Tahoma', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.hidden {
+    opacity: 0;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1100px;
+    padding: 0 24px;
+}
+
+/* NavBar  */
+nav {
+    margin-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--secondary-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    padding: 18px 32px;
+}
+
+nav div.user {
+    display: flex;
+    align-items: center;
+    color: var(--text-color);
+    gap: 30px;
+}
+nav div.user img.logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--green-color);
+}
+
+nav div.user p {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+nav div.user p span{
+    color: var(--green-color);
+}
+
+nav form.login input {
+    background: var(--input-bg);
+    color: var(--text-color);
+    border: 1px solid var(--input-border);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-right: 8px;
+    font-size: 1rem;
+    transition: border 0.2s;
+}
+nav form.login input:focus {
+    outline: var(--focus-outline);
+    border-color: var(--green-color);
+}
+nav form.login button {
+    padding: 10px 24px;
+    border: none;
+    background: var(--green-color);
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    box-shadow: 0 2px 8px rgba(34,209,132,0.08);
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+nav form.login button:hover, nav form.login button:focus {
+    background: #1bb16a;
+    box-shadow: 0 4px 16px rgba(34,209,132,0.18);
+    transform: translateY(-2px) scale(1.03);
+    outline: var(--focus-outline);
+}
+
+/* Movements */
+
+.balance {
+    margin-top: 48px;
+    background: var(--secondary-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    padding: 32px 40px;
+    text-align: center;
+}
+.balance h2 {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+/* Movements */
+main div.movements{
+    border-radius: var(--border-radius);
+    flex: 2;
+    background: var(--secondary-bg);
+    box-shadow: var(--card-shadow);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+main div.movements div.box{
+    background: var(--box-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 32px;
+    padding: 16px 28px;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    transition: background 0.2s;
+}
+main div.movements div.box:nth-child(even) {
+    background: #23262f99;
+}
+main div.movements div.box:hover {
+    background: #23262fcc;
+}
+main div.movements div.box div.pos-label{
+    background: var(--green-color);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+main div.movements div.box div.neg-label{
+    background: var(--red-color);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+main div.movements div.box p.mov {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* actions */
+main div.actions{
+    padding: 24px;
+    border-radius: var(--border-radius);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: var(--secondary-bg);
+    box-shadow: var(--card-shadow);
+}
+
+/* loans box */
+main div.actions div{
+    flex: 1;
+    background: var(--box-bg);
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+main div.actions div h3{
+    font-size: 1.3rem;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 8px;
+} 
+main div.actions div form input{
+    background: var(--input-bg);
+    color: var(--text-color);
+    border: 1px solid var(--input-border);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    transition: border 0.2s;
+}
+main div.actions div form input:focus {
+    outline: var(--focus-outline);
+    border-color: var(--green-color);
+}
+
+main div.actions div button{
+    margin-top: 10px;
+    color: #fff;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+main div.actions div button.loans_btn{
+    background: var(--green-color);
+    box-shadow: 0 2px 8px rgba(34,209,132,0.08);
+}
+main div.actions div button.loans_btn:hover, main div.actions div button.loans_btn:focus {
+    background: #1bb16a;
+    box-shadow: 0 4px 16px rgba(34,209,132,0.18);
+    transform: translateY(-2px) scale(1.03);
+    outline: var(--focus-outline);
+}
+main div.actions div button.delete-account_btn{
+    background: var(--red-color);
+    box-shadow: 0 2px 8px rgba(255,76,96,0.08);
+}
+main div.actions div button.delete-account_btn:hover, main div.actions div button.delete-account_btn:focus {
+    background: #d9364a;
+    box-shadow: 0 4px 16px rgba(255,76,96,0.18);
+    transform: translateY(-2px) scale(1.03);
+    outline: var(--focus-outline);
+}
+
+main div.actions div.delete-account {
+    padding: 20px;
+}
+
+.movements-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 32px;
+    background: var(--secondary-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+    margin-top: 32px;
+}
+.movements-info div.info{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.movements-info  h4 {
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.movements-info  div.info div.total-deposit h4 >span{
+    color: var(--green-color);
+}
+.movements-info  div.info div.total-withdraw h4 >span{
+    color: var(--red-color);
+}
+.movements-info .logout h4 {
+    color: #fff;
+    background: #23262F;
+    padding: 8px 18px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+    .container {
+        padding: 0 8px;
+    }
+    nav {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 12px;
+    }
+    .balance {
+        padding: 24px 10px;
+    }
+    .movements-info {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 10px;
+    }
+}
+@media (max-width: 600px) {
+    nav div.user img.logo {
+        width: 48px;
+        height: 48px;
+    }
+    .balance h2 {
+        font-size: 1.3rem;
+    }
+    main div.movements, main div.actions {
+        padding: 10px;
+    }
+    main div.movements div.box {
+        padding: 10px 12px;
+        font-size: 1rem;
+    }
+}
+
+/* Accessibility: Focus Styles */
+button:focus, input:focus {
+    outline: var(--focus-outline);
+    z-index: 2;
+}
+
+
+
+
+
+
+
+
